@@ -12,12 +12,13 @@
 .homeContainer {
   position: relative;
   background: transparent;
-  height: 14vh;
+  height: clamp(3rem, 7vw, 6rem);
+  overflow: hidden;
 }
 
 .homeWave {
   position: absolute;
-  height: 140px;
+  height: 100%;
   width: 100%;
   background: $yellow;
   bottom: 0;

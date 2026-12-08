@@ -3,79 +3,32 @@ import styles from './Contact.module.scss';
 
 export const Contact = () => {
   const { t } = useTranslation();
-  const url = 'https://wa.me';
-
-  const whatsAppContactHandler = (
-    e: React.MouseEvent<HTMLElement, MouseEvent>
-  ) => {
-    e.preventDefault();
-    e.stopPropagation();
-
-    const finalUrl = `${url}/${t('contact.whatsAppNumber')}?text=${encodeURI(
-      t('contact.whatsAppMessage')
-    )}`;
-
-    window.open(finalUrl);
-  };
-  const instragramContactHandler = (
-    e: React.MouseEvent<HTMLElement, MouseEvent>
-  ) => {
-    e.preventDefault();
-    e.stopPropagation();
-
-    const url = t('contact.instagramUrl');
-
-    window.open(url);
-  };
-  const facebookContactHandler = (
-    e: React.MouseEvent<HTMLElement, MouseEvent>
-  ) => {
-    e.preventDefault();
-    e.stopPropagation();
-
-    const url = t('contact.facebookUrl');
-
-    window.open(url);
-  };
-
+  const contacts = [
+    { name: 'WhatsApp', icon: 'pi-whatsapp', href: `https://wa.me/${t('contact.whatsAppNumber')}?text=${encodeURI(t('contact.whatsAppMessage'))}` },
+    { name: 'Instagram', icon: 'pi-instagram', href: t('contact.instagramUrl') },
+    { name: 'Facebook', icon: 'pi-facebook', href: t('contact.facebookUrl') },
+  ];
   return (
     <>
-      <section id="contact" className={`p-28 ${styles.contactSection}`}>
-        <h2 className="text-4xl text-center bold mb-8">{t('contact.title')}</h2>
-        <div className="flex width-full justify-around items-start py-20">
-          <i
-            className="pi pi-whatsapp text-8xl cursor-pointer"
-            onClick={whatsAppContactHandler}
-          ></i>
-          <i
-            className="pi pi-instagram text-8xl cursor-pointer"
-            onClick={instragramContactHandler}
-          ></i>
-          <i
-            className="pi pi-facebook text-8xl cursor-pointer"
-            onClick={facebookContactHandler}
-          ></i>
+      <section id="contact" aria-labelledby="contact-title" className={styles.contactSection}>
+        <div className="section-shell">
+          <h2 id="contact-title" className="mx-auto mb-10 max-w-3xl text-center">{t('contact.title')}</h2>
+          <div className="grid gap-4 sm:grid-cols-3">
+            {contacts.map((contact) => (
+              <a key={contact.name} href={contact.href} target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
+                <i aria-hidden="true" className={`pi ${contact.icon} text-4xl`} />
+                <span>{contact.name}</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            ))}
+          </div>
         </div>
       </section>
-      <section
-        className={`flex flex-col items-center justify-center pb-10 ${styles.contactCopyRightSection}`}
-      >
-        <div className={styles.skewed}></div>
-        <p className="block text-center mb-8">
-          {t('contact.copyRightText', { year: new Date().getFullYear() })}
-        </p>
-        <p className="block text-center">
-          Powered by{' '}
-          <a
-            href="http://diei.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="cursor-pointer"
-          >
-            DIEI
-          </a>
-        </p>
-      </section>
+      <footer className={`flex flex-col items-center justify-center pb-10 ${styles.contactCopyRightSection}`}>
+        <div className={styles.skewed} aria-hidden="true" />
+        <p className="relative px-5 text-center mb-8">{t('contact.copyRightText', { year: new Date().getFullYear() })}</p>
+        <p className="relative px-5 text-center">Powered by{' '}<a href="http://diei.com" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center underline">DIEI</a></p>
+      </footer>
     </>
   );
 };

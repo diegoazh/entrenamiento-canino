@@ -13,11 +13,13 @@ import { Contact } from './sections/Contact';
 
 function App() {
   return (
-    <div className="flex flex-col w-full overflow-x-hidden">
+    <div className="w-full">
       <Header />
-      <Home />
-      <Training />
-      <About />
+      <main>
+        <Home />
+        <Training />
+        <About />
+      </main>
       <Contact />
       <ScrollTop className="scrollTopBackground" />
     </div>

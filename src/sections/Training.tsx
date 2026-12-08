@@ -1,6 +1,4 @@
 import styles from './Training.module.scss';
-import { Card } from 'primereact/card';
-import { Carousel, CarouselResponsiveOption } from 'primereact/carousel';
 import { useTranslation } from 'react-i18next';
 import dogsImage from '../assets/adiestramiento-canino.webp';
 import puppiesImage from '../assets/adiestramiento-cachorros.webp';
@@ -45,74 +43,28 @@ export const Training = () => {
     },
   ];
 
-  const responsiveOptions: CarouselResponsiveOption[] = [
-    {
-      breakpoint: '0',
-      numVisible: 2,
-      numScroll: 2,
-    },
-    {
-      breakpoint: '0',
-      numVisible: 2,
-      numScroll: 2,
-    },
-    {
-      breakpoint: '0',
-      numVisible: 2,
-      numScroll: 2,
-    },
-  ];
-
-  const HtmlContentComponent = ({ content }: { content: IService }) => {
-    return (
-      <p className="my-4 text-justify">
-                  <img
-            src={content.image}
-            alt={content.title}
-            className="w-6/12 border-4 border-solid border-yellow-500 rounded float-left m-4"
-          />
-        {t(content.description).split('\n').map((p) => {
-          return (
-            <>
-              {p}
-              <br />
-            </>
-          );
-        })}
-      </p>
-    );
-  };
-
-  const carouselTemplate = (service: IService) => {
-    return (
-      <Card
-        title={t(service.title)}
-        className={`mr-20 ${styles.trainingCardWidth}`}
-      >
-        <div className="flex justify-center items-start">
-          <HtmlContentComponent content={service} />
-        </div>
-      </Card>
-    );
-  };
-
   return (
-    // TODO: improve this carousel for different views
     <>
-      <section id="training" className={`p-24 ${styles.trainingSection}`}>
-        <Carousel
-          value={services}
-          itemTemplate={carouselTemplate}
-          numVisible={2}
-          numScroll={2}
-          responsiveOptions={responsiveOptions}
-          circular={true}
-          autoplayInterval={3000}
-        />
+      <section id="training" aria-labelledby="training-title" className={styles.trainingSection}>
+        <div className="section-shell">
+          <h2 id="training-title" className="mb-10">{t('menu.services')}</h2>
+          <div className="space-y-12">
+            {services.map((service) => (
+              <article key={service.title} className="service-card grid items-start gap-6 md:grid-cols-[1fr_2fr] md:gap-10">
+                <img src={service.image} alt={t(service.title)} loading="lazy" className="brand-image w-full" />
+                <div className="min-w-0">
+                  <h3 className="mb-6">{t(service.title)}</h3>
+                  <div className="reading-copy space-y-5">
+                    {t(service.description).split('\n').filter(Boolean).map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                  </div>
+                  <a href="#contact" className="text-link mt-6">{t('menu.contact')} <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
       </section>
-      <div className={styles.trainingContainer}>
-        <div className={styles.trainingWave}></div>
-      </div>
+      <div className={styles.trainingContainer} aria-hidden="true"><div className={styles.trainingWave} /></div>
     </>
   );
 };

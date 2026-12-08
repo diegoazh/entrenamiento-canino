@@ -1,9 +1,9 @@
 @import './assets/app-variables.scss';
 
 .scrollTopBackground {
-  background-color: $brown-light !important;
-
-  * {
-    color: $brown-light4 !important;
-  }
+  background-color: $brown-dark !important;
+  color: $yellow !important;
+  width: 3rem;
+  height: 3rem;
+  * { color: inherit !important; }
 }
