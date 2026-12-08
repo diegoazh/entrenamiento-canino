@@ -25,7 +25,6 @@ export const Contact = () => {
         </div>
       </section>
       <footer className={`flex flex-col items-center justify-center pb-10 ${styles.contactCopyRightSection}`}>
-        <div className={styles.skewed} aria-hidden="true" />
         <p className="relative px-5 text-center mb-8">{t('contact.copyRightText', { year: new Date().getFullYear() })}</p>
         <p className="relative px-5 text-center">Powered by{' '}<a href="http://diei.com" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center underline">DIEI</a></p>
       </footer>
