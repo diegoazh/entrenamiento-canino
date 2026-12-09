@@ -1,22 +1,22 @@
 @import '../assets/app-variables.scss';
 
-.contactSection { background-color: $orange; }
-.contactLink {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-  min-height: 88px;
-  padding: 1rem;
-  border: 2px solid $brown-dark;
-  border-radius: .25rem;
-  font-weight: 700;
-  &:first-child { background: $brown-dark; color: $yellow; }
-  &:hover { text-decoration: underline; }
+.contactSection {
+  background: $brown-dark;
+  color: $yellow;
+  border-top: 4px solid $orange;
+  h2 { font-weight: 500; max-width: 24ch; }
+}
+.contactSection .contactLink {
+  background: $yellow;
+  color: $brown-dark;
+  border-color: $yellow;
+  &:not(:first-child) { background: transparent; color: $yellow; }
+  &:hover { background: $orange; color: $brown-dark; border-color: $orange; }
 }
 .contactCopyRightSection {
   background-color: $brown-dark;
   color: $brown-light4;
-  padding-top: 4rem;
+  padding-top: 2rem;
+  font-size: .875rem;
+  border-top: 1px solid $brown;
 }

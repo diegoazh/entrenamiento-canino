@@ -12,13 +12,12 @@ export const Contact = () => {
     <>
       <section id="contact" aria-labelledby="contact-title" className={styles.contactSection}>
         <div className="section-shell">
-          <h2 id="contact-title" className="mx-auto mb-10 max-w-3xl text-center">{t('contact.title')}</h2>
-          <div className="grid gap-4 sm:grid-cols-3">
+          <h2 id="contact-title" className="mb-6">{t('contact.title')}</h2>
+          <div className="action-group">
             {contacts.map((contact) => (
-              <a key={contact.name} href={contact.href} target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
-                <i aria-hidden="true" className={`pi ${contact.icon} text-4xl`} />
+              <a key={contact.name} href={contact.href} target="_blank" rel="noopener noreferrer" className={`action-link ${styles.contactLink}`}>
+                <i aria-hidden="true" className={`pi ${contact.icon}`} />
                 <span>{contact.name}</span>
-                <span aria-hidden="true">↗</span>
               </a>
             ))}
           </div>

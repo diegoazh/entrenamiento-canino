@@ -1,4 +1,5 @@
 import styles from './Training.module.scss';
+import { ServiceDescription } from '../components/ServiceDescription';
 import { useTranslation } from 'react-i18next';
 import dogsImage from '../assets/adiestramiento-canino.webp';
 import puppiesImage from '../assets/adiestramiento-cachorros.webp';
@@ -47,16 +48,15 @@ export const Training = () => {
     <section id="training" aria-labelledby="training-title" className={styles.trainingSection}>
       <div className="section-shell">
         <h2 id="training-title" className="mb-10">{t('menu.services')}</h2>
-        <div className="space-y-12">
-          {services.map((service) => (
-            <article key={service.title} className="service-card grid items-start gap-6 md:grid-cols-[1fr_2fr] md:gap-10">
-              <img src={service.image} alt={t(service.title)} loading="lazy" className="brand-image w-full" />
+        <div className="space-y-8">
+          {services.map((service, index) => (
+            <article key={service.title} className="service-card">
+              <span className="program-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+              <h3 className="mb-6">{t(service.title)}</h3>
+              <img src={service.image} alt={t(service.title)} loading="lazy" className="program-image" />
               <div className="min-w-0">
-                <h3 className="mb-6">{t(service.title)}</h3>
-                <div className="reading-copy space-y-5">
-                  {t(service.description).split('\n').filter(Boolean).map((paragraph, index) => <p key={index}>{paragraph}</p>)}
-                </div>
-                <a href="#contact" className="text-link mt-6">{t('menu.contact')} <span aria-hidden="true">↗</span></a>
+                <ServiceDescription text={t(service.description)} />
+                <a href="#contact" className="action-link mt-6">{t('menu.contact')}</a>
               </div>
             </article>
           ))}

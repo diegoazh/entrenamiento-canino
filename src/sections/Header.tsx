@@ -6,15 +6,15 @@ export const Header = () => {
   const { t } = useTranslation();
   return (
     <header id="menu">
-      <div className="mx-auto flex max-w-7xl flex-col items-center gap-4 px-5 py-5 md:flex-row md:justify-between md:px-10">
+      <div className={styles.headerInner}>
         <a href="#home" aria-label={t('menu.home')} className="shrink-0">
-          <Logo role="img" aria-label="Ignacio Torres — Entrenamiento Canino" className={`h-28 w-28 md:h-36 md:w-36 ${styles.headerMenuLogoShadow}`} />
+          <Logo role="img" aria-label="Ignacio Torres — Entrenamiento Canino" className={styles.logo} />
         </a>
-        <nav aria-label={t('menu.home')} className="w-full md:w-auto">
-          <ul className="grid grid-cols-2 gap-2 md:flex md:flex-wrap md:gap-4">
+        <nav aria-label={t('menu.home')} className="min-w-0">
+          <ul className="flex flex-wrap justify-center gap-x-2">
             {(['home', 'services', 'about', 'contact'] as const).map((item) => (
               <li key={item}>
-                <a className={`nav-link ${item === 'contact' ? 'action-link' : ''}`} href={`#${item === 'services' ? 'training' : item}`}>
+                <a className="nav-link" href={`#${item === 'services' ? 'training' : item}`}>
                   {t(`menu.${item}`)}
                 </a>
               </li>
