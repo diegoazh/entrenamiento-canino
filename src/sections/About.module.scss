@@ -1,6 +1,6 @@
 @import '../assets/app-variables.scss';
 
 .aboutSection {
-  background: white;
-  border-top: 1px solid $brown-light3;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
 }

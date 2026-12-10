@@ -1,7 +1,7 @@
 @import '../assets/app-variables.scss';
 
 .contactSection {
-  background: $brown-dark;
+  background: var(--footer);
   color: $yellow;
   border-top: 4px solid $orange;
   h2 { font-weight: 500; max-width: 24ch; }
@@ -14,8 +14,8 @@
   &:hover { background: $orange; color: $brown-dark; border-color: $orange; }
 }
 .contactCopyRightSection {
-  background-color: $brown-dark;
-  color: $brown-light4;
+  background-color: var(--footer);
+  color: var(--footer-ink);
   padding-top: 2rem;
   font-size: .875rem;
   border-top: 1px solid $brown;

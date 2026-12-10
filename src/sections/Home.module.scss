@@ -1,11 +1,11 @@
 @import '../assets/app-variables.scss';
 
 .homeSection {
-  background: white;
+  background: var(--surface);
   :global(.section-shell) { padding-top: 1rem; }
 }
 .heroPanel {
-  background: $yellow;
+  background: var(--hero);
   border-radius: .75rem;
   padding: 2rem 1rem;
   border-top: 4px solid $orange;
