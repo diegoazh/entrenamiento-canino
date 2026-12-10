@@ -33,7 +33,28 @@
     },
     "about": {
       "title": "¿Quien es Ignacio Torres?",
-      "content": "La pasión por los perros viene desde la cuna, toda mi vida sentí curiosidad sobre cómo se comportaban los perros, siempre quise aprender a comunicarme con ellos y saber cómo ayudarlos cuando tenían problemas, a calmarse cuando tenían miedo, se ponían agresivos, cuando tenían ansiedad al quedarse solos y todos los problemas que vemos en los perros desde muy chico siempre quise intervenir y ayudarles. Para mí estar con perros y pasar tiempo con ellos, es algo fascinante, siempre tratando de entender su lenguaje sus emociones, sus gestos.\n\nAl pasar el tiempo fue convirtiéndose en una realidad, y a los 16 años comencé mis estudios sobre el comportamiento canino. Tuve muchos mentores a lo largo de mi carrera, intente sacar lo mejor de cada uno según mi propio punto de vista que siempre fue muy claro, yo quería trabajar con perros revolucionando el adiestramiento, salir de lo convencional y tradicional donde había mucho maltrato, eso siempre fue en contra del todo lo que yo sentía y no soportaba ver cómo algunos perros sufrían por ese tipo de adiestramiento.\n\nMi formación, Carlos Alfonso López es el autor de la mayoría de mis libros y una persona a la cual admiro profundamente, James O Heare, Frank H., Lindssay Steven., MC Connel P. ,. Claudio Gerzovich, Entre otros forman mi biblioteca los favoritos.\n\nMis mentores en la práctica el gran Osbaldo Bonavera, Antonio Bellido Del Sid, Juan Carlos Moreda, Juan Pablo Frisicaro. Mis profundos agradecimientos a todos ellos.\n\nNeuropsicología canina.\n\nAdiestramiento Cognitivo emocional.\n\nTécnicas avanzadas de adiestramiento para perros de trabajo.\n\nRastro, búsqueda en grandes áreas, búsqueda de explosivos, narcóticos, cadáver y personas vivas.\n\nAdiestramiento de perros de intervención táctica grupos especiales de la fuerza.\n\nPerros para funciones militares.\n\nPerros para seguridad de personas custodias y seguridad para familias.\n\nTécnico en corrección de conductas caninas, enfoque gestionalista.\n\nAdiestramiento para perros de deporte IGP, Ring Francés.\n\nEsta profesión está en constante evolución, lo que sabíamos hace 10 años es absolutamente diferente a lo que sabemos hoy, la ciencia avanzó y nos proporciona técnicas y conocimientos sorprendentes los cuales actualicé de manera constante y lo seguiré haciendo durante toda mi vida, porque la curiosidad que siento por entender a los perros y mejorarles la vida no solo no mermo nunca, sino que cada vez es más intensa.\n\nEstoy agradecido de poder ayudar a las familias y a los perros a entenderse cada vez mejor y a través de técnicas absolutamente amigables, respetando a los perros y cuidando de su salud comportamental, física y emocional.",
+      "intro": [
+        "La pasión por los perros viene desde la cuna, toda mi vida sentí curiosidad sobre cómo se comportaban los perros, siempre quise aprender a comunicarme con ellos y saber cómo ayudarlos cuando tenían problemas, a calmarse cuando tenían miedo, se ponían agresivos, cuando tenían ansiedad al quedarse solos y todos los problemas que vemos en los perros desde muy chico siempre quise intervenir y ayudarles. Para mí estar con perros y pasar tiempo con ellos, es algo fascinante, siempre tratando de entender su lenguaje sus emociones, sus gestos.",
+        "Al pasar el tiempo fue convirtiéndose en una realidad, y a los 16 años comencé mis estudios sobre el comportamiento canino. Tuve muchos mentores a lo largo de mi carrera, intente sacar lo mejor de cada uno según mi propio punto de vista que siempre fue muy claro, yo quería trabajar con perros revolucionando el adiestramiento, salir de lo convencional y tradicional donde había mucho maltrato, eso siempre fue en contra del todo lo que yo sentía y no soportaba ver cómo algunos perros sufrían por ese tipo de adiestramiento.",
+        "Mi formación, Carlos Alfonso López es el autor de la mayoría de mis libros y una persona a la cual admiro profundamente, James O Heare, Frank H., Lindssay Steven., MC Connel P. ,. Claudio Gerzovich, Entre otros forman mi biblioteca los favoritos.",
+        "Mis mentores en la práctica el gran Osbaldo Bonavera, Antonio Bellido Del Sid, Juan Carlos Moreda, Juan Pablo Frisicaro. Mis profundos agradecimientos a todos ellos."
+      ],
+      "trainingTitle": "Formación y especialidades",
+      "training": [
+        "Neuropsicología canina.",
+        "Adiestramiento Cognitivo emocional.",
+        "Técnicas avanzadas de adiestramiento para perros de trabajo.",
+        "Rastro, búsqueda en grandes áreas, búsqueda de explosivos, narcóticos, cadáver y personas vivas.",
+        "Adiestramiento de perros de intervención táctica grupos especiales de la fuerza.",
+        "Perros para funciones militares.",
+        "Perros para seguridad de personas custodias y seguridad para familias.",
+        "Técnico en corrección de conductas caninas, enfoque gestionalista.",
+        "Adiestramiento para perros de deporte IGP, Ring Francés."
+      ],
+      "closing": [
+        "Esta profesión está en constante evolución, lo que sabíamos hace 10 años es absolutamente diferente a lo que sabemos hoy, la ciencia avanzó y nos proporciona técnicas y conocimientos sorprendentes los cuales actualicé de manera constante y lo seguiré haciendo durante toda mi vida, porque la curiosidad que siento por entender a los perros y mejorarles la vida no solo no mermo nunca, sino que cada vez es más intensa.",
+        "Estoy agradecido de poder ayudar a las familias y a los perros a entenderse cada vez mejor y a través de técnicas absolutamente amigables, respetando a los perros y cuidando de su salud comportamental, física y emocional."
+      ],
       "imageAlt": "Ignacion Torres junto a dos de sus alumnos caninos",
       "imageAlt2": "Ignacion Torres junto a un pastor aleman de trabajo"
     },

@@ -23,7 +23,9 @@ for (const key of ['home', 'services', 'about', 'contact']) {
 for (const key of ['dogs', 'puppies', 'aggressive', 'work', 'tutor']) {
   assert.ok(es.training[key].description.length > 100);
 }
-assert.ok(es.about.content.length > 1000);
+assert.ok([...es.about.intro, ...es.about.training, ...es.about.closing].join('\n\n').length > 1000);
+// The dedicated actual-renderer check pins every original biography line.
+await import('./check-about.mjs');
 // Compile in memory: exercise the actual renderer without generated test files.
 const source = await readFile(new URL('../src/components/ServiceDescription.tsx', import.meta.url), 'utf8');
 const compiled = ts.transpileModule(source, {

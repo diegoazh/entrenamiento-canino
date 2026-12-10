@@ -4,3 +4,35 @@
   background: var(--surface);
   border-top: 1px solid var(--border);
 }
+
+.formation {
+  padding-block: 1.25rem;
+  border-block: 1px solid var(--border);
+
+  h3 {
+    margin: 0 0 1rem;
+    font-size: 1.125rem;
+    line-height: 1.4;
+    color: inherit;
+  }
+}
+
+.trainingList {
+  margin: 0;
+  padding-left: 1.25rem;
+  list-style: disc;
+
+  li {
+    padding-left: 0.25rem;
+    line-height: 1.6;
+
+    & + li {
+      margin-top: 0.5rem;
+    }
+
+    &::marker {
+      color: var(--muted);
+      font-size: 0.75em;
+    }
+  }
+}
