@@ -4,7 +4,9 @@
   background: var(--footer);
   color: $yellow;
   border-top: 4px solid $orange;
-  h2 { font-weight: 500; max-width: 24ch; }
+  text-align: center;
+  h2 { font-weight: 500; max-width: 24ch; margin-inline: auto; }
+  :global(.action-group) { justify-content: center; }
 }
 .contactSection .contactLink {
   background: $yellow;
