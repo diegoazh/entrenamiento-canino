@@ -21,7 +21,7 @@ Live site: <https://diegoazh.github.io/entrenamiento-canino/>
 
 ## Running locally
 
-Requirements: Node.js 20 and pnpm. The deploy workflow uses Node 20 and sets up pnpm 8, while `package.json` declares `pnpm@10.6.2` in `packageManager`.
+Requirements: Node.js 20 and pnpm. The exact pnpm version is set in the `packageManager` field of `package.json`.
 
 ```sh
 pnpm install
@@ -40,7 +40,7 @@ Scripts from `package.json`:
 
 ## Deployment
 
-`.github/workflows/deploy-to-gh-pages.yml` deploys to GitHub Pages on every push to `main` (and on manual dispatch). It installs dependencies with `pnpm install`, runs `pnpm run build` and publishes `dist/`. Anything merged into `main` goes live.
+`.github/workflows/deploy-to-gh-pages.yml` deploys to GitHub Pages on every push to `main` (and on manual dispatch). It installs dependencies, runs `pnpm run build` and publishes `dist/`. Anything merged into `main` goes live.
 
 ## Project structure
 
